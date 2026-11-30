@@ -1,13 +1,15 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
     "generated_at": "2026-10-05T10:29:08Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-ancestors-v1",
-    "source_commit": "9763790",
+    "source_commit": "9763790316639c2951b3f44cc6f2627c4774c0bb",
     "generation_method": "hierarchical",
     "scope": "Ancestors of interpreted items only: Distinctio 44 (jb2v19-daa2440, 7 of 7 items), with a partial entry for the whole work (1 of 44 distinctions). The EDF has no level between the distinctions and the work. Other distinctions have no interpreted children and are omitted.",
-    "source_structure": "~/Projects/scta/scta-projectfiles/jb2v19.xml"
+    "source_structure": "~/Projects/scta/scta-projectfiles/jb2v19.xml",
+    "structure_commit": "a5dc285baa382393d8618426a490aee5f6d96a2d"
   },
   "jb2v19-daa2440": {
     "summary": "Distinction 44, the last of Book II, takes its cue from the Master's treatment of whether the power to sin comes from God and whether one should resist authority, and Mair turns it into a sustained treatise on power, obedience and dominion in seven questions. The first question holds that both the power of sinning and the evil act are from God, defending this against William of Auxerre's logical objections, and denies that sin diminishes the soul's natural good. The second establishes that political hierarchy is rational and that inferiors are bound in conscience to obey spiritual and temporal superiors within the limits of divine law. It adds a theory of just taxation bounded by the common good and Augustine's rule that the higher jurisdiction prevails in conflicts of command. The third and fourth apply this to relations with non-Christians. Christian princes may reconquer lands seized from Christians and, by the Church's authority, take even lands justly held by infidels who work against the faith, which Mair uses to justify the Spanish conquest in the Atlantic, partly by appeal to Aristotelian natural slavery. Adult Jews may not be forced to the faith, but children held as slaves or captured in war may be baptized against their parents' will, while peaceable Jews under Christian rule are to be tolerated and their children left with them. The fifth ranks regimes after Aristotle, judging monarchy best and hereditary succession better than election. It develops a counseled monarchy in which the king is bound in conscience to heed wise counsel yet remains above it, and treats the Church as a royal polity. The sixth denies that the king owns everything in his realm, distinguishing his governing dominion from his subjects' property, which he may take only in public necessity and proportionally. Its doubts argue that Israel sinned in asking for a king but not in remaining under one, and defend noble primogeniture while requiring provision for younger children. The seventh rejects FitzRalph's thesis that mortal sin forfeits dominion as the condemned error of Wyclif and Hus. It closes Book II with a defense of service and legal slavery under the law of nations, together with praise for the absence of slavery in France and Britain.",
@@ -45,7 +47,7 @@
       "common good"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "jb2v19-d110933",
@@ -61,7 +63,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-05T10:29:08Z",
-      "source_commit": "9763790",
+      "source_commit": "9763790316639c2951b3f44cc6f2627c4774c0bb",
       "source_structure": "~/Projects/scta/scta-projectfiles/jb2v19.xml"
     }
   },
@@ -93,7 +95,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-05T10:29:08Z",
-      "source_commit": "9763790",
+      "source_commit": "9763790316639c2951b3f44cc6f2627c4774c0bb",
       "source_structure": "~/Projects/scta/scta-projectfiles/jb2v19.xml"
     }
   }
